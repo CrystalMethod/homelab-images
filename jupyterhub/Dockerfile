@@ -27,7 +27,7 @@ ARG CONFIGURABLE_HTTP_PROXY_VERSION=5.4.0
 # renovate: datasource=pypi depName=jupyterlab-git versioning=pep440
 ARG JUPYTERLAB_GIT_VERSION=0.55.0
 # renovate: datasource=pypi depName=jupyter-ai versioning=pep440
-ARG JUPYTER_AI_VERSION=3.2.0
+ARG JUPYTER_AI_VERSION=3.3.0
 
 USER root
 
